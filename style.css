@@ -1,0 +1,317 @@
+/* ===========================
+   GLOBAL RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.7;
+    font-size:1rem;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:2rem;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:.5rem;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-bottom:1rem;
+}
+
+header img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:5px solid white;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav{
+    background:#111827;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:1.5rem;
+    padding:1rem;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:1rem;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+    width:90%;
+    max-width:1100px;
+    margin:2rem auto;
+    background:white;
+    padding:2rem;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+section h2{
+    color:#1e3a8a;
+    margin-bottom:1rem;
+    text-align:center;
+    font-size:2rem;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+#about p{
+    text-align:justify;
+    font-size:1rem;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+#skills ul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:1rem;
+    list-style:none;
+}
+
+#skills li{
+    background:#1e3a8a;
+    color:white;
+    padding:.8rem 1.5rem;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+#skills li:hover{
+    background:#2563eb;
+    cursor:pointer;
+}
+
+/* ===========================
+   EDUCATION TABLE
+=========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#1e3a8a;
+    color:white;
+    padding:1rem;
+}
+
+table td{
+    padding:1rem;
+    text-align:center;
+}
+
+table,
+th,
+td{
+    border:1px solid #ccc;
+}
+
+tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+tr:hover{
+    background:#eef6ff;
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+#projects h3{
+    color:#2563eb;
+    margin-top:2rem;
+    margin-bottom:.5rem;
+}
+
+#projects p{
+    background:#f8fafc;
+    border-left:5px solid #2563eb;
+    padding:1rem;
+    border-radius:8px;
+    margin-bottom:1.5rem;
+}
+
+#projects a{
+    color:#1e3a8a;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#projects a:hover{
+    color:#2563eb;
+}
+
+/* ===========================
+   CONTACT FORM
+=========================== */
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    font-weight:bold;
+    margin-top:.7rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea{
+    width:100%;
+    padding:.8rem;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-top:.4rem;
+    margin-bottom:1rem;
+    font-size:1rem;
+}
+
+textarea{
+    resize:vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right:.5rem;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    padding:.8rem;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:1rem;
+    margin-top:1rem;
+}
+
+input[type="reset"]{
+    background:#dc2626;
+}
+
+input[type="submit"]:hover{
+    background:#2563eb;
+}
+
+input[type="reset"]:hover{
+    background:#b91c1c;
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+    transition:.3s;
+}
+
+a:hover{
+    cursor:pointer;
+}
+
+/* ===========================
+   FOOTER (Optional)
+=========================== */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:1rem;
+    margin-top:2rem;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+header img{
+    width:160px;
+    height:160px;
+}
+
+nav{
+    flex-direction:column;
+    align-items:center;
+}
+
+section{
+    width:95%;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+#skills ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width:100%;
+}
+
+}
